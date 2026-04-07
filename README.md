@@ -1,0 +1,1 @@
+Resume classification is the automated process of analyzing resume content to categorize it into job roles, domains, or skill groups using machine learning and NLP, helping recruiters screen large volumes of applications efficiently.Key Purpose It extracts structured data from unstructured resumes,Key Purpose It extracts structured data
